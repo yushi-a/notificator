@@ -42,3 +42,10 @@ updates:
       timezone: Asia/Tokyo
     commit-message:
       prefix: "build(docker)"
+    groups:
+      # ベースイメージの minor/patch はまとめて 1 PR にする。major は個別 PR で確認する
+      docker-minor-and-patch:
+        applies-to: version-updates
+        update-types:
+          - minor
+          - patch
